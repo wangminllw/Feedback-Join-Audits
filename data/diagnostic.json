@@ -1,0 +1,13 @@
+{
+  "tpch": {
+    "universal": 2666,
+    "tie_on_release": 15,
+    "suboptimal": 7
+  },
+  "taxi": {
+    "universal": 548,
+    "tie_on_release": 7,
+    "suboptimal": 37
+  },
+  "finite": 1194
+}

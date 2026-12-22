@@ -1,0 +1,1045 @@
+{
+  "dataset_sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+  "reference_sha256": "ccdd3c5ece200801552d2de88c44862124a0d53719776049bc240586203905c7",
+  "python": "3.12.16",
+  "duckdb": "1.4.4",
+  "architecture": "x86_64",
+  "status": "all checks passed",
+  "caps_matching_frozen_width": 48,
+  "caps_with_same_realized_endpoints": 48,
+  "local_bucket_cap_cells": 13208,
+  "local_settings": 16,
+  "timing_protocol": "Same process, one warm-up and five alternating paired builds. Median of 16 configuration medians. Local menus with recovery only.",
+  "median_menu_ms": {
+    "original": 5.657773,
+    "phase": 2.5656895
+  },
+  "timings": [
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 32,
+      "tariff": "graded",
+      "samples_ms": {
+        "original": [
+          17.032955,
+          17.589285,
+          17.085235,
+          17.117493,
+          16.977482
+        ],
+        "phase": [
+          5.691864,
+          5.621166,
+          5.688318,
+          5.595978,
+          5.600886
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "samples_ms": {
+        "original": [
+          9.788784,
+          9.760862,
+          10.029768,
+          9.807523,
+          9.867133
+        ],
+        "phase": [
+          4.321528,
+          4.198753,
+          4.062137,
+          4.155828,
+          4.101526
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 64,
+      "tariff": "graded",
+      "samples_ms": {
+        "original": [
+          4.230301,
+          3.329431,
+          3.601492,
+          3.469604,
+          3.350804
+        ],
+        "phase": [
+          1.47787,
+          1.808418,
+          1.96224,
+          1.855519,
+          1.676449
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "samples_ms": {
+        "original": [
+          4.036779,
+          3.12942,
+          2.741044,
+          2.51943,
+          2.422574
+        ],
+        "phase": [
+          1.877161,
+          1.274442,
+          1.27303,
+          1.17395,
+          1.111095
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 32,
+      "tariff": "graded",
+      "samples_ms": {
+        "original": [
+          17.607136,
+          17.464982,
+          17.627206,
+          17.866578,
+          42.79625
+        ],
+        "phase": [
+          5.946639,
+          5.846939,
+          5.889964,
+          5.845036,
+          5.824365
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "samples_ms": {
+        "original": [
+          6.682269,
+          6.230006,
+          6.937944,
+          6.351399,
+          7.023844
+        ],
+        "phase": [
+          3.105504,
+          2.981507,
+          2.871561,
+          2.987737,
+          3.417094
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 64,
+      "tariff": "graded",
+      "samples_ms": {
+        "original": [
+          4.385365,
+          4.522761,
+          4.534759,
+          4.831387,
+          29.74261
+        ],
+        "phase": [
+          2.038685,
+          1.986376,
+          2.198576,
+          2.005014,
+          2.095121
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "samples_ms": {
+        "original": [
+          4.034255,
+          4.050049,
+          4.035357,
+          4.364192,
+          28.88724
+        ],
+        "phase": [
+          1.958534,
+          1.873246,
+          1.831242,
+          1.839444,
+          1.808027
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 32,
+      "tariff": "graded",
+      "samples_ms": {
+        "original": [
+          18.202825,
+          17.441607,
+          12.845294,
+          12.757292,
+          12.33137
+        ],
+        "phase": [
+          5.948342,
+          5.8406,
+          3.823407,
+          3.760872,
+          3.680491
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "samples_ms": {
+        "original": [
+          6.631522,
+          6.969853,
+          6.774187,
+          6.4239,
+          7.307102
+        ],
+        "phase": [
+          3.192386,
+          3.000115,
+          2.829928,
+          3.333738,
+          3.00361
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 64,
+      "tariff": "graded",
+      "samples_ms": {
+        "original": [
+          2.78449,
+          2.83777,
+          2.906905,
+          2.75154,
+          2.77117
+        ],
+        "phase": [
+          1.31285,
+          1.410667,
+          1.277587,
+          1.292349,
+          1.283586
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "samples_ms": {
+        "original": [
+          2.448733,
+          3.028258,
+          4.16356,
+          2.498359,
+          2.527332
+        ],
+        "phase": [
+          1.13981,
+          1.169744,
+          2.733873,
+          1.160741,
+          1.115542
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 32,
+      "tariff": "graded",
+      "samples_ms": {
+        "original": [
+          17.706336,
+          17.567757,
+          17.586406,
+          17.734148,
+          17.537232
+        ],
+        "phase": [
+          6.156867,
+          5.845467,
+          6.035163,
+          5.826858,
+          6.638163
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "samples_ms": {
+        "original": [
+          9.943996,
+          9.883634,
+          9.986729,
+          9.839337,
+          10.374424
+        ],
+        "phase": [
+          4.417412,
+          4.329308,
+          4.232772,
+          4.353104,
+          4.232623
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 64,
+      "tariff": "graded",
+      "samples_ms": {
+        "original": [
+          4.699066,
+          4.592215,
+          4.508638,
+          4.909603,
+          4.565345
+        ],
+        "phase": [
+          2.210984,
+          2.104864,
+          2.165456,
+          2.143642,
+          2.126186
+        ]
+      }
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "samples_ms": {
+        "original": [
+          15.774396,
+          4.893198,
+          4.633277,
+          4.169678,
+          3.979541
+        ],
+        "phase": [
+          1.669077,
+          2.395442,
+          1.760885,
+          1.871773,
+          1.706804
+        ]
+      }
+    }
+  ],
+  "direct_chaining": [
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.1,
+      "cap": 78,
+      "cost": 78,
+      "worst_width": 27269781,
+      "lower": 164602877,
+      "upper": 183834845,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.25,
+      "cap": 197,
+      "cost": 197,
+      "worst_width": 995463,
+      "lower": 183547075,
+      "upper": 183721893,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.5,
+      "cap": 394,
+      "cost": 394,
+      "worst_width": 72989,
+      "lower": 183694865,
+      "upper": 183715727,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.1,
+      "cap": 76,
+      "cost": 76,
+      "worst_width": 22575988,
+      "lower": 170078593,
+      "upper": 183747086,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.25,
+      "cap": 191,
+      "cost": 191,
+      "worst_width": 847422,
+      "lower": 183575057,
+      "upper": 183720603,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.5,
+      "cap": 383,
+      "cost": 383,
+      "worst_width": 15895,
+      "lower": 183710185,
+      "upper": 183714761,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.1,
+      "cap": 78,
+      "cost": 78,
+      "worst_width": 19128387,
+      "lower": 168778804,
+      "upper": 183741842,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.25,
+      "cap": 197,
+      "cost": 197,
+      "worst_width": 256752,
+      "lower": 183623071,
+      "upper": 183727504,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.5,
+      "cap": 394,
+      "cost": 394,
+      "worst_width": 1386,
+      "lower": 183713334,
+      "upper": 183714348,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.1,
+      "cap": 76,
+      "cost": 76,
+      "worst_width": 3919412,
+      "lower": 180566432,
+      "upper": 183727555,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.25,
+      "cap": 191,
+      "cost": 191,
+      "worst_width": 14496,
+      "lower": 183705814,
+      "upper": 183714381,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-03",
+      "right_day": "2023-01-07",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.5,
+      "cap": 383,
+      "cost": 245,
+      "worst_width": 0,
+      "lower": 183713882,
+      "upper": 183713882,
+      "true": 183713882,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.1,
+      "cap": 78,
+      "cost": 78,
+      "worst_width": 31617634,
+      "lower": 151065525,
+      "upper": 173431182,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.25,
+      "cap": 197,
+      "cost": 197,
+      "worst_width": 624810,
+      "lower": 172664478,
+      "upper": 172830682,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.5,
+      "cap": 394,
+      "cost": 394,
+      "worst_width": 33473,
+      "lower": 172815361,
+      "upper": 172820448,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.1,
+      "cap": 76,
+      "cost": 76,
+      "worst_width": 28135067,
+      "lower": 153349966,
+      "upper": 173431182,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.25,
+      "cap": 191,
+      "cost": 191,
+      "worst_width": 557670,
+      "lower": 172694927,
+      "upper": 172828907,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.5,
+      "cap": 383,
+      "cost": 383,
+      "worst_width": 7976,
+      "lower": 172819036,
+      "upper": 172820113,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.1,
+      "cap": 78,
+      "cost": 78,
+      "worst_width": 24356609,
+      "lower": 152968352,
+      "upper": 173516544,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.25,
+      "cap": 197,
+      "cost": 197,
+      "worst_width": 197209,
+      "lower": 172759683,
+      "upper": 172828413,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.5,
+      "cap": 394,
+      "cost": 394,
+      "worst_width": 456,
+      "lower": 172819719,
+      "upper": 172820059,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.1,
+      "cap": 76,
+      "cost": 76,
+      "worst_width": 5695781,
+      "lower": 169897712,
+      "upper": 172839309,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.25,
+      "cap": 191,
+      "cost": 191,
+      "worst_width": 9621,
+      "lower": 172816263,
+      "upper": 172820351,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-07",
+      "right_day": "2023-01-16",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.5,
+      "cap": 383,
+      "cost": 243,
+      "worst_width": 0,
+      "lower": 172820022,
+      "upper": 172820022,
+      "true": 172820022,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.1,
+      "cap": 78,
+      "cost": 78,
+      "worst_width": 22197379,
+      "lower": 124246221,
+      "upper": 140380079,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.25,
+      "cap": 197,
+      "cost": 197,
+      "worst_width": 572061,
+      "lower": 139818845,
+      "upper": 140045429,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.5,
+      "cap": 394,
+      "cost": 394,
+      "worst_width": 43188,
+      "lower": 140022148,
+      "upper": 140032804,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.1,
+      "cap": 76,
+      "cost": 76,
+      "worst_width": 21365946,
+      "lower": 126366265,
+      "upper": 140195790,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.25,
+      "cap": 191,
+      "cost": 191,
+      "worst_width": 500364,
+      "lower": 139925251,
+      "upper": 140036974,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.5,
+      "cap": 383,
+      "cost": 383,
+      "worst_width": 7956,
+      "lower": 140029355,
+      "upper": 140030798,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.1,
+      "cap": 78,
+      "cost": 78,
+      "worst_width": 16868685,
+      "lower": 126259279,
+      "upper": 140103385,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.25,
+      "cap": 197,
+      "cost": 197,
+      "worst_width": 171062,
+      "lower": 139982569,
+      "upper": 140036625,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.5,
+      "cap": 394,
+      "cost": 394,
+      "worst_width": 914,
+      "lower": 140029848,
+      "upper": 140030624,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.1,
+      "cap": 76,
+      "cost": 76,
+      "worst_width": 4347930,
+      "lower": 137805884,
+      "upper": 140103351,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.25,
+      "cap": 191,
+      "cost": 191,
+      "worst_width": 7427,
+      "lower": 140027872,
+      "upper": 140031525,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-16",
+      "right_day": "2023-01-29",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.5,
+      "cap": 383,
+      "cost": 241,
+      "worst_width": 0,
+      "lower": 140030428,
+      "upper": 140030428,
+      "true": 140030428,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.1,
+      "cap": 78,
+      "cost": 78,
+      "worst_width": 24688194,
+      "lower": 134960690,
+      "upper": 152715242,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.25,
+      "cap": 197,
+      "cost": 197,
+      "worst_width": 604264,
+      "lower": 152089439,
+      "upper": 152234491,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 32,
+      "tariff": "graded",
+      "fraction": 0.5,
+      "cap": 394,
+      "cost": 394,
+      "worst_width": 46144,
+      "lower": 152217992,
+      "upper": 152224764,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.1,
+      "cap": 76,
+      "cost": 76,
+      "worst_width": 19653651,
+      "lower": 138444436,
+      "upper": 152593552,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.25,
+      "cap": 191,
+      "cost": 191,
+      "worst_width": 625749,
+      "lower": 151971238,
+      "upper": 152228352,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 32,
+      "tariff": "two_tier",
+      "fraction": 0.5,
+      "cap": 383,
+      "cost": 383,
+      "worst_width": 5601,
+      "lower": 152222765,
+      "upper": 152224186,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.1,
+      "cap": 78,
+      "cost": 78,
+      "worst_width": 19055479,
+      "lower": 137256690,
+      "upper": 152685428,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.25,
+      "cap": 197,
+      "cost": 197,
+      "worst_width": 211268,
+      "lower": 152140162,
+      "upper": 152236299,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 64,
+      "tariff": "graded",
+      "fraction": 0.5,
+      "cap": 394,
+      "cost": 394,
+      "worst_width": 1418,
+      "lower": 152223418,
+      "upper": 152224194,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.1,
+      "cap": 76,
+      "cost": 76,
+      "worst_width": 4379485,
+      "lower": 149221494,
+      "upper": 152244276,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.25,
+      "cap": 191,
+      "cost": 191,
+      "worst_width": 7830,
+      "lower": 152221033,
+      "upper": 152224815,
+      "true": 152224099,
+      "same_endpoints": true
+    },
+    {
+      "left_day": "2023-01-29",
+      "right_day": "2023-01-03",
+      "buckets": 64,
+      "tariff": "two_tier",
+      "fraction": 0.5,
+      "cap": 383,
+      "cost": 243,
+      "worst_width": 0,
+      "lower": 152224099,
+      "upper": 152224099,
+      "true": 152224099,
+      "same_endpoints": true
+    }
+  ]
+}

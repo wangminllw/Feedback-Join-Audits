@@ -1,0 +1,219 @@
+{
+  "data_sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+  "total_inventories": 256,
+  "constant": 0,
+  "duplicate_caps_removed": 0,
+  "all": {
+    "inventories": 256,
+    "decisions": 768,
+    "strict": 19,
+    "inventories_with_gain": 13,
+    "max_saving": 1,
+    "cost_pairs": [
+      {
+        "adaptive": 1,
+        "fixed": 1,
+        "count": 488
+      },
+      {
+        "adaptive": 2,
+        "fixed": 2,
+        "count": 190
+      },
+      {
+        "adaptive": 2,
+        "fixed": 3,
+        "count": 18
+      },
+      {
+        "adaptive": 3,
+        "fixed": 3,
+        "count": 63
+      },
+      {
+        "adaptive": 3,
+        "fixed": 4,
+        "count": 1
+      },
+      {
+        "adaptive": 4,
+        "fixed": 4,
+        "count": 8
+      }
+    ]
+  },
+  "by_size": {
+    "4": {
+      "inventories": 228,
+      "decisions": 684,
+      "strict": 18,
+      "inventories_with_gain": 12,
+      "max_saving": 1,
+      "cost_pairs": [
+        {
+          "adaptive": 1,
+          "fixed": 1,
+          "count": 448
+        },
+        {
+          "adaptive": 2,
+          "fixed": 2,
+          "count": 167
+        },
+        {
+          "adaptive": 2,
+          "fixed": 3,
+          "count": 18
+        },
+        {
+          "adaptive": 3,
+          "fixed": 3,
+          "count": 51
+        }
+      ]
+    },
+    "5": {
+      "inventories": 28,
+      "decisions": 84,
+      "strict": 1,
+      "inventories_with_gain": 1,
+      "max_saving": 1,
+      "cost_pairs": [
+        {
+          "adaptive": 1,
+          "fixed": 1,
+          "count": 40
+        },
+        {
+          "adaptive": 2,
+          "fixed": 2,
+          "count": 23
+        },
+        {
+          "adaptive": 3,
+          "fixed": 3,
+          "count": 12
+        },
+        {
+          "adaptive": 3,
+          "fixed": 4,
+          "count": 1
+        },
+        {
+          "adaptive": 4,
+          "fixed": 4,
+          "count": 8
+        }
+      ]
+    }
+  },
+  "by_quarter": {
+    "1": {
+      "inventories": 256,
+      "decisions": 256,
+      "strict": 10,
+      "inventories_with_gain": 10,
+      "max_saving": 1,
+      "cost_pairs": [
+        {
+          "adaptive": 1,
+          "fixed": 1,
+          "count": 146
+        },
+        {
+          "adaptive": 2,
+          "fixed": 2,
+          "count": 73
+        },
+        {
+          "adaptive": 2,
+          "fixed": 3,
+          "count": 10
+        },
+        {
+          "adaptive": 3,
+          "fixed": 3,
+          "count": 23
+        },
+        {
+          "adaptive": 4,
+          "fixed": 4,
+          "count": 4
+        }
+      ]
+    },
+    "2": {
+      "inventories": 256,
+      "decisions": 256,
+      "strict": 2,
+      "inventories_with_gain": 2,
+      "max_saving": 1,
+      "cost_pairs": [
+        {
+          "adaptive": 1,
+          "fixed": 1,
+          "count": 165
+        },
+        {
+          "adaptive": 2,
+          "fixed": 2,
+          "count": 61
+        },
+        {
+          "adaptive": 2,
+          "fixed": 3,
+          "count": 1
+        },
+        {
+          "adaptive": 3,
+          "fixed": 3,
+          "count": 25
+        },
+        {
+          "adaptive": 3,
+          "fixed": 4,
+          "count": 1
+        },
+        {
+          "adaptive": 4,
+          "fixed": 4,
+          "count": 3
+        }
+      ]
+    },
+    "3": {
+      "inventories": 256,
+      "decisions": 256,
+      "strict": 7,
+      "inventories_with_gain": 7,
+      "max_saving": 1,
+      "cost_pairs": [
+        {
+          "adaptive": 1,
+          "fixed": 1,
+          "count": 177
+        },
+        {
+          "adaptive": 2,
+          "fixed": 2,
+          "count": 56
+        },
+        {
+          "adaptive": 2,
+          "fixed": 3,
+          "count": 7
+        },
+        {
+          "adaptive": 3,
+          "fixed": 3,
+          "count": 15
+        },
+        {
+          "adaptive": 4,
+          "fixed": 4,
+          "count": 1
+        }
+      ]
+    }
+  }
+}

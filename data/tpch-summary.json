@@ -1,0 +1,33 @@
+{
+  "duckdb": [
+    "v1.4.4",
+    "6ddac802ff",
+    "Andium"
+  ],
+  "tpc_h_scale": 0.05,
+  "seed": 321271,
+  "paired_cases": 36,
+  "rows": 180,
+  "matched_controls": {
+    "largest_left": {
+      "lower_worst_width": 2,
+      "smaller_realized": 0,
+      "median_worst_reduction": 0.0
+    },
+    "smallest_left": {
+      "lower_worst_width": 36,
+      "smaller_realized": 36,
+      "median_worst_reduction": 0.44058786329140454
+    },
+    "largest_median_deviation": {
+      "lower_worst_width": 31,
+      "smaller_realized": 31,
+      "median_worst_reduction": 0.05317450143851092
+    },
+    "uniform_random": {
+      "lower_worst_width": 36,
+      "smaller_realized": 36,
+      "median_worst_reduction": 0.45147501140223134
+    }
+  }
+}

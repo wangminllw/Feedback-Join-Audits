@@ -1,0 +1,91 @@
+{
+  "phase": {
+    "seed": 32001,
+    "sizes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "trials_per_size": 40,
+    "degrees_and_costs": "uniform integers 0..4",
+    "caps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "distinct_instance_plan_pairs": 5040,
+    "tested_caps": 2160
+  },
+  "chained": {
+    "seed": 32003,
+    "trials": 100,
+    "alternating_buckets": [
+      2,
+      3
+    ],
+    "sizes": "1..4",
+    "degrees_and_costs": "uniform integers 0..4",
+    "caps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "tested_caps": 900
+  },
+  "knapsack": {
+    "publisher_threshold_cells": 17721,
+    "seed": 32002,
+    "item_counts": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "trials_per_size": 20,
+    "values": "uniform integers 1..12",
+    "prices": "uniform integers 1..5",
+    "caps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "distinct_instance_item_subsets": 1240,
+    "tested_caps": 900
+  },
+  "clique": {
+    "vertices": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "isolated_padding_keys": 3,
+    "all_labeled_graphs": 1098,
+    "budgets": "2..number of original vertices",
+    "graph_plan_pairs": 230960,
+    "graph_budget_pairs": 4306
+  },
+  "status": "all checks passed"
+}

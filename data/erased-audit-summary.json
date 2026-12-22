@@ -1,0 +1,7 @@
+{
+  "finite_sweep_checks": 946,
+  "panels": 16,
+  "improves_no_loss": 16,
+  "median_reduction_vs_no_loss": 0.0003073135200857848,
+  "improves_largest_left": 16
+}

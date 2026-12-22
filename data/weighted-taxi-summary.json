@@ -1,0 +1,63 @@
+{
+  "dataset_sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+  "panels": 48,
+  "improvement": {
+    "greedy_width": {
+      "panels": 48,
+      "strict": 23,
+      "median_fraction": 0.0,
+      "max_fraction": 0.7996485061511424,
+      "realized_better": 23,
+      "realized_worse": 0
+    },
+    "largest_left": {
+      "panels": 48,
+      "strict": 30,
+      "median_fraction": 0.04191210920322616,
+      "max_fraction": 0.8189038919777601,
+      "realized_better": 23,
+      "realized_worse": 7
+    },
+    "degree_over_cost": {
+      "panels": 48,
+      "strict": 31,
+      "median_fraction": 0.04191210920322616,
+      "max_fraction": 0.7883008356545961,
+      "realized_better": 23,
+      "realized_worse": 8
+    },
+    "cheapest": {
+      "panels": 48,
+      "strict": 44,
+      "median_fraction": 0.5343968949549565,
+      "max_fraction": 0.9673063198624585,
+      "realized_better": 44,
+      "realized_worse": 0
+    }
+  },
+  "greedy_by_tariff": {
+    "graded": {
+      "panels": 24,
+      "strict": 18,
+      "median_fraction": 0.055055732739206935,
+      "max_fraction": 0.7996485061511424,
+      "realized_better": 18,
+      "realized_worse": 0
+    },
+    "two_tier": {
+      "panels": 24,
+      "strict": 5,
+      "median_fraction": 0.0,
+      "max_fraction": 0.13949724889416334,
+      "realized_better": 5,
+      "realized_worse": 0
+    }
+  },
+  "median_planning_ms": {
+    "weighted_optimal": 9.678150527179241,
+    "greedy_width": 43.67654980160296,
+    "largest_left": 3.7248498992994428,
+    "cheapest": 3.3563502365723252,
+    "degree_over_cost": 4.4339997111819685
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "cases": 48,
+  "global_better_than_proportional": 44,
+  "global_better_than_largest_global": 8,
+  "proportional_median_reduction": 0.29338118932781254,
+  "realized_better_vs_largest_global": 2,
+  "realized_worse_vs_largest_global": 6
+}

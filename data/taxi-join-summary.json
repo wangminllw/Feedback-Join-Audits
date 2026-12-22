@@ -1,0 +1,27 @@
+{
+  "seed": 32398,
+  "matched_configs": 48,
+  "matched_comparisons": {
+    "largest_left": {
+      "strictly_smaller_worst": 12,
+      "median_worst_width_reduction": 0.0,
+      "strictly_smaller_realized": 10
+    },
+    "smallest_left": {
+      "strictly_smaller_worst": 44,
+      "median_worst_width_reduction": 0.97207325801715,
+      "strictly_smaller_realized": 44
+    },
+    "largest_median_deviation": {
+      "strictly_smaller_worst": 21,
+      "median_worst_width_reduction": 0.0,
+      "strictly_smaller_realized": 21
+    },
+    "uniform_random": {
+      "strictly_smaller_worst": 44,
+      "median_worst_width_reduction": 0.9661896825351428,
+      "strictly_smaller_realized": 44
+    }
+  },
+  "data_sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572"
+}

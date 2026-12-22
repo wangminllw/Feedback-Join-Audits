@@ -1,0 +1,17 @@
+{
+  "product": {
+    "(8, 'certified')": 1124,
+    "(8, 'fallback')": 44,
+    "(8, 'stop')": 444,
+    "(8, 'strict')": 4,
+    "(32, 'certified')": 283,
+    "(32, 'stop')": 121,
+    "(32, 'strict')": 0
+  },
+  "bib": {
+    "('all', 'certified')": 164,
+    "('all', 'fallback')": 15,
+    "('all', 'stop')": 1413,
+    "('all', 'strict')": 6
+  }
+}

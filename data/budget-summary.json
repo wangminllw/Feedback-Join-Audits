@@ -1,0 +1,80 @@
+{
+  "duckdb": "1.4.4",
+  "caps": [
+    32768,
+    65536,
+    131072,
+    262144,
+    524288,
+    1048576
+  ],
+  "matched_configs": 32,
+  "strict_minimax_improvements": {
+    "proportional": 32,
+    "largest_dp": 1
+  },
+  "median_worst_reduction": {
+    "proportional": 0.04218922978759229,
+    "largest_dp": 0.0
+  },
+  "total_threshold_certifications": {
+    "proportional": 165,
+    "minimax_dp": 167,
+    "largest_dp": 167
+  },
+  "safe_buffered_choices": {
+    "proportional": 136,
+    "minimax_dp": 138,
+    "largest_dp": 138
+  },
+  "oracle_buffered_choices": 152,
+  "median_cost_ms": {
+    "plan_table_seconds": 286.88814997440204,
+    "allocation_seconds": 149.70370003720745,
+    "cold_connection_batch_seconds": 14.234900008887053,
+    "warm_batch_seconds": 12.590149999596179,
+    "warm_point_seconds": 230.5663000443019
+  },
+  "operator_measurements": {
+    "1": {
+      "buffered": {
+        "seconds": 0.1017131000990048,
+        "peak_result_rows": 114942
+      },
+      "streamed": {
+        "seconds": 0.09877759998198599,
+        "peak_result_rows": 16384
+      }
+    },
+    "2": {
+      "buffered": {
+        "seconds": 0.2330410999711603,
+        "peak_result_rows": 258329
+      },
+      "streamed": {
+        "seconds": 0.21851809998042881,
+        "peak_result_rows": 16384
+      }
+    },
+    "3": {
+      "buffered": {
+        "seconds": 0.030936599941924214,
+        "peak_result_rows": 29093
+      },
+      "streamed": {
+        "seconds": 0.0288678000215441,
+        "peak_result_rows": 16384
+      }
+    },
+    "4": {
+      "buffered": {
+        "seconds": 0.025522900046780705,
+        "peak_result_rows": 28032
+      },
+      "streamed": {
+        "seconds": 0.026161600020714104,
+        "peak_result_rows": 16384
+      }
+    }
+  }
+}

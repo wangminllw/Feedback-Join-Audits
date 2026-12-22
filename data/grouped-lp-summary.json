@@ -1,0 +1,18 @@
+{
+  "taxi": {
+    "tested": 448,
+    "gains": 17,
+    "median_constraint_ratio": 0.8527249134948096,
+    "median_expanded_ms": 5.714399972930551,
+    "median_grouped_ms": 5.654649983625859,
+    "faster_cases": 264
+  },
+  "synthetic": {
+    "tested": 48,
+    "gains": 8,
+    "median_constraint_ratio": 0.015625,
+    "median_expanded_ms": 59.25959994783625,
+    "median_grouped_ms": 7.382899988442659,
+    "faster_cases": 48
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "seed": 310327,
+  "inventory_pairs": 196,
+  "audit_budget_cells": 980,
+  "full_permutation_cells": 42,
+  "cross_bucket_cells": 390,
+  "realized_audit_intervals": 980
+}
